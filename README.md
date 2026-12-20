@@ -2,7 +2,7 @@
 
 An AI chat app built with Express, MongoDB and the Vercel AI SDK. The chatbot plays the role of **DevPilot, a coding tutor**, remembers the conversation, and lets you pick which Gemini model answers.
 
-**Live link:** https://YOUR-APP.vercel.app  <!-- replace after deploying -->
+**Live link:** https://dev-pilot-iet8rz3qw-arehman1.vercel.app/  
 
 ## Features
 
